@@ -46,7 +46,8 @@ le resultat etait idéale et totalement ce que je cherche
 -l'auto crtique est importante pour ameliorer le prompt
 -la verification des informations est importante pour eviter les fausses informations (hallucinations): la reponse, fluide detaillée et convaincante n'est pas automatiquement vrai  
 -toujours evaluer apres chaque version et comparer, ajouter et ameliorer jusqu'a atteindre la bonne reponse
--assurer que le prompt est comprehensible pour le ia pour qu'il puisse generer la reponse q'on souhaite rapidement
+-assurer que le prompt est comprehensible pour le ia pour qu'il puisse generer la 
+reponse q'on souhaite rapidement
 
 ### Difficultés rencontrées
 -la formulation parfaite du prompt necessite du temps c'est pourquoi la réponse du ia n'etait pas parfait mais plutot proche de ce qu'on souhaite achever
@@ -217,7 +218,7 @@ Vérification effectuée : Publication issue d'un média spécialisé reconnu en
 
 la crédibilité n'est pas assuré puisqu'on cherche a tranvers l'internet et la fausse information peut nous rencontrer avec des preuves sans savoir qu'elle est fausse (similaires aux Un mensonge pieux (white lies))
 
-## Semaine 4 — 30/10/2026 (workshop 2)
+## Semaine 4 — 30/10/2026 (workshop 3)
 ## ce que j'ai fait
 au cours de cette seance on a demandé a l'assistant ai d'analyser un documemnt au but de savoir la validité de sa reponse 
 prompt donné: Analyse ce document PDF. Identifie sa problématique, ses objectifs, sa méthodologie, ses principaux résultats et ses limites. Présente les informations dans un tableau et indique les pages correspondantes lorsque cela est possible. N’ajoute aucune information absente du document
@@ -225,14 +226,14 @@ sa reponse est sour forme d'un tableau detaillé  selon ce qu'on a demandé dans
 
 ### Ce que j'ai appris: 
 -pour que le AI  donne un resultat concret et juste, il faut detailler le prompt selon le besoin peronnelle 
--si on desire du contenu hors du document on doit le demander et le meme raisonnement pour le cas de ne pas vouloir le des informations hors le document fournis
+-si on desire du contenu hors du document on doit le demander et le meme raisonnement pour le cas de ne pas vouloir des informations hors le document fournis
 -toujours verifier les information fournis dans la repone car il peut ajouter des infor non desirée mais liée au sujet du document
 
 ### Difficultés rencontrées:
 il faut toujours verifier le contenu de la reponse pour eviter les informations non desirés car la majorité du temps il donnt des infromations lié au document fournis mais n'exsiste pas dans ce dernier
 
 
-## Semaine 5 — 13/11/2026 
+## Semaine 5 — 13/11/2026 (workshop 4)
 
 ## ce que j'ai fait
 au cours de cette seance, on a demandé au IA de definir le agent IA sous la prompte "c'est quoi l'agent IA" puis " les etapes pour construire un agent IA"
@@ -259,7 +260,7 @@ les etapes pour construire un agent ia:
 7-Évaluer, tracer et itérer
 
 ### Difficultés rencontrées:
--pour créer un agent IA, il faut suirvre toute ces etapes 
+pour créer un agent IA, il faut suirvre- toute ces etapes 
 
 -un agent ia necessite beaucoups de temps pour evaluer et trouver le bugs du code 
 
